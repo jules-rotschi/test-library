@@ -1,0 +1,10 @@
+/.vs
+
+/Client
+
+/x64
+/TestLibrary
+
+Client.cpp
+
+TestLibrary.vcxproj.user
